@@ -1,0 +1,6 @@
+order_band,customers,pct_of_customers,total_orders
+1 order,1419,32.91,1419
+2-3 orders,1335,30.96,3195
+4-6 orders,808,18.74,3854
+7-12 orders,508,11.78,4447
+13+ orders,242,5.61,6298
