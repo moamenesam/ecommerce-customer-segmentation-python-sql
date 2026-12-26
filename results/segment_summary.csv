@@ -1,0 +1,7 @@
+segment,customers,pct_of_customers,revenue,pct_of_revenue,avg_days_since_last_order,avg_orders,avg_customer_value
+1. Champions,1068,24.77,5879805.86,66.57,13.0,10.7,5505.44
+2. Loyal,843,19.55,1247624.24,14.13,38.0,3.8,1479.98
+4. At risk,675,15.65,1117351.37,12.65,144.0,3.8,1655.34
+6. Hibernating,1051,24.37,357288.5,4.05,211.0,1.1,339.95
+5. Needs attention,332,7.7,119023.82,1.35,51.0,1.2,358.51
+3. New / promising,343,7.95,110909.47,1.26,18.0,1.3,323.35
